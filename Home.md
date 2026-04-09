@@ -1,4 +1,4 @@
-# Mixtape
+![alt](url)# Mixtape
 <img src="https://github.com/user-attachments/assets/dcc95eaf-a575-4ed9-9c42-d172b7e0abcb" width="400" height="400">
 
 ## Project Synopsis:
@@ -8,9 +8,11 @@ Mixtape gives music back its social roots. Build a profile that actually reflect
 
 Music has always been how cultures recognize themselves. Mixtape is how you find your people.
 ## Our Team:
-| Yamilett | Zee | Member |
+| Yamilett | Zee | Jack |
 |:---:|:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/07415706-36ff-4ede-88d3-098780df7f9d" width="200"> | <img src="https://github.com/user-attachments/assets/63c54583-451b-49aa-a6c9-52a5a14d57af" width="125"> | Image |![alt](url)
+| <img src="https://github.com/user-attachments/assets/07415706-36ff-4ede-88d3-098780df7f9d" width="200"> | <img src="https://github.com/user-attachments/assets/63c54583-451b-49aa-a6c9-52
+![IMG_0805](https://github.com/user-attachments/assets/5d913f24-43b0-440e-b399-153254518c9e)
+a5a14d57af" width="125"> | ![alt](url)
 
 **Theme Song:** Leave the Door Open
 

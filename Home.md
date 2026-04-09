@@ -10,7 +10,7 @@ Music has always been how cultures recognize themselves. Mixtape is how you find
 ## Our Team:
 | Yamilett | Zee | Jack | Alan |
 |:---:|:---:|:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/07415706-36ff-4ede-88d3-098780df7f9d" width="200"> | <img src="https://github.com/user-attachments/assets/63c54583-451b-49aa-a6c9-52a5a14d57af" width="125"> | <img src="https://github.com/user-attachments/assets/5d913f24-43b0-440e-b399-153254518c9e" width="150"> | Alan |
+| <img src="https://github.com/user-attachments/assets/07415706-36ff-4ede-88d3-098780df7f9d" width="200"> | <img src="https://github.com/user-attachments/assets/63c54583-451b-49aa-a6c9-52a5a14d57af" width="125"> | <img src="https://github.com/user-attachments/assets/5d913f24-43b0-440e-b399-153254518c9e" width="150"> | <img src="images/headshot_ma.JPG" width="150"> |
 
 **Theme Song:** Leave the Door Open
 
@@ -20,7 +20,7 @@ Member | Skills | Personal Traits | Desired Growth | Weaknesses
 Yamilett | React Native, AWS, UI/UX | Detail-oriented, responsible, friendly | System Design & Backend Programming | Project Coordination & Time Management
 Zee | React Native, Backend Programming, Databases | Reliable, welcoming | Front-end design, prototyping | Leadership, task allocation
 Jack | Python, AI/ML, System Design | Curious, entrepreneurial, driven | Frontend development, product design | Delegation, scoping ambiguity
-Alan | Python, Product Management | Adaptive, resourceful, collaborative | Full-stack development, system design | Scoping ambiguity, time management
+Alan | Python, C/C++, some React | Curious, hands-on, team-oriented | Frontend development, product design | Delegation, time management
 
 
 ## Team Communication:

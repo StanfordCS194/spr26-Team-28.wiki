@@ -8,9 +8,9 @@ Mixtape gives music back its social roots. Build a profile that actually reflect
 
 Music has always been how cultures recognize themselves. Mixtape is how you find your people.
 ## Our Team:
-| Yamilett | Zee | Jack |
-|:---:|:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/07415706-36ff-4ede-88d3-098780df7f9d" width="200"> | <img src="https://github.com/user-attachments/assets/63c54583-451b-49aa-a6c9-52a5a14d57af" width="125"> | <img src="https://github.com/user-attachments/assets/5d913f24-43b0-440e-b399-153254518c9e" width="150"> |
+| Yamilett | Zee | Jack | Alan |
+|:---:|:---:|:---:|:---:|
+| <img src="https://github.com/user-attachments/assets/07415706-36ff-4ede-88d3-098780df7f9d" width="200"> | <img src="https://github.com/user-attachments/assets/63c54583-451b-49aa-a6c9-52a5a14d57af" width="125"> | <img src="https://github.com/user-attachments/assets/5d913f24-43b0-440e-b399-153254518c9e" width="150"> | Alan |
 
 **Theme Song:** Leave the Door Open
 
@@ -20,6 +20,7 @@ Member | Skills | Personal Traits | Desired Growth | Weaknesses
 Yamilett | React Native, AWS, UI/UX | Detail-oriented, responsible, friendly | System Design & Backend Programming | Project Coordination & Time Management
 Zee | React Native, Backend Programming, Databases | Reliable, welcoming | Front-end design, prototyping | Leadership, task allocation
 Jack | Python, AI/ML, System Design | Curious, entrepreneurial, driven | Frontend development, product design | Delegation, scoping ambiguity
+Alan | Python, Product Management | Adaptive, resourceful, collaborative | Full-stack development, system design | Scoping ambiguity, time management
 
 
 ## Team Communication:
@@ -27,3 +28,4 @@ The team can be contacted through the `team-28` Slack channel. Alternatively, yo
 * Yamilett Estrada-Reyes (yamilett@stanford.edu)
 * Zee Lakkis (zlakkis@stanford.edu)
 * Jack Fox (jackffox@stanford.edu)
+* Alan Ma (alanpma@stanford.edu)

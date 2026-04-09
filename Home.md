@@ -2,7 +2,11 @@
 <img src="https://github.com/user-attachments/assets/dcc95eaf-a575-4ed9-9c42-d172b7e0abcb" width="400" height="400">
 
 ## Project Synopsis:
+Mixtape brings the social layer Spotify was always missing. Music has always been how people find each other — from parties to concerts, a shared song was a handshake, a shorthand, a way of saying 'I see you.' But somewhere in the age of algorithmic feeds and endless content, that connection got lost. We're more online than ever, and somehow more isolated for it.
 
+Mixtape gives music back its social roots. Build a profile that actually reflects your taste — pin the tracks and albums that define you, and share what you've been listening to through stories that capture a moment in time. Discover new songs through people, not black-box algorithms: get recommendations powered by listeners with similar taste, and see what your friends have been playing on repeat. Mixtape even suggests new people to follow based on your musical DNA, so your feed becomes a place of genuine discovery — not just content.
+
+Music has always been how cultures recognize themselves. Mixtape is how you find your people.
 ## Our Team:
 | Yamilett | Zee | Member |
 |:---:|:---:|:---:|

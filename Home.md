@@ -1,6 +1,5 @@
-## Team Name: Mixtape
-
-## Team Logo:
+# Mixtape
+<img src="https://github.com/user-attachments/assets/dcc95eaf-a575-4ed9-9c42-d172b7e0abcb" width="400" height="400">
 
 ## Project Synopsis:
 

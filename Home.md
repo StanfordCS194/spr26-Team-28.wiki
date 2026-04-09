@@ -8,7 +8,7 @@
 |:---:|:---:|:---:|
 | <img src="https://github.com/user-attachments/assets/07415706-36ff-4ede-88d3-098780df7f9d" width="200"> | Image | Image |
 
-**Theme Song:**
+**Theme Song:** Leave the Door Open
 
 ## Team Member Matrix:
 Member | Skills | Personal Traits | Desired Growth | Weaknesses

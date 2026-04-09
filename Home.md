@@ -10,7 +10,7 @@ Music has always been how cultures recognize themselves. Mixtape is how you find
 ## Our Team:
 | Yamilett | Zee | Member |
 |:---:|:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/07415706-36ff-4ede-88d3-098780df7f9d" width="200"> | <img src="https://github.com/user-attachments/assets/63c54583-451b-49aa-a6c9-52a5a14d57af" width="150"> | Image |
+| <img src="https://github.com/user-attachments/assets/07415706-36ff-4ede-88d3-098780df7f9d" width="200"> | <img src="https://github.com/user-attachments/assets/63c54583-451b-49aa-a6c9-52a5a14d57af" width="125"> | Image |
 
 **Theme Song:** Leave the Door Open
 

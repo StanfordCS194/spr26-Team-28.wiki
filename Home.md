@@ -18,7 +18,7 @@ Music has always been how cultures recognize themselves. Mixtape is how you find
 Member | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | ---
 Yamilett | React Native, AWS, UI/UX | Detail-oriented, responsible, friendly | System Design & Backend Programming | Project Coordination & Time Management
-Zee | React Native... | ... | ... | ...
+Zee | React Native, Backend Programming, Databases | Reliable, welcoming | Front-end design, prototyping | Leadership, task allocation
 
 ## Team Communication:
 The team can be contacted through the `team-28` Slack channel. Alternatively, you can reach out to individual members using the email addresses listed below:

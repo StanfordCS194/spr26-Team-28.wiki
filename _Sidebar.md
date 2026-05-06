@@ -7,3 +7,4 @@
   * [Alan's Page](https://github.com/StanfordCS194/spr26-Team-28/wiki/Alan's-Page)
 * [Product Requirements Document (PRD)](https://docs.google.com/document/d/1H5AdcGC7P249WiivRiKoAAjKwykkv4I2t4I_4hu4j9U/edit?usp=sharing)
 * [Customery Discovery Document](https://docs.google.com/document/d/1MYwBRIF075-R7I5Jz9_Ng1lch8sLtxvW8KxehoXx8rw/edit?usp=sharing)
+* [Measure for Success Document] (https://docs.google.com/document/d/1OiNQpW8OupHvnIIR8j2HfL-lwXKUurgzTKqXJ_ZaZJg/edit?usp=sharing)
